@@ -1,0 +1,22 @@
+{
+  "name": "Trading Academy — Forex",
+  "short_name": "Trading Academy",
+  "description": "Panduan lengkap belajar trading forex",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#020805",
+  "theme_color": "#00ff6a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
